@@ -18,8 +18,9 @@ Note: It features a 0201 test LED originally used as a fun challenge for solderi
 A IPEX connector is used to debug and monitor the 3.3v rail ripple and transient performance. Note that IPEX connectors are not meant for frequent unplugging and replugging. The socket is rated for 30-50 mating cycles
 
 #### Please consider buying me coffee if you find this project helpful :)
-<img width="245" height="49.5" alt="670f5a01c01ea9191809398c_support_me_on_kofi_blue" src="https://github.com/user-attachments/assets/a7a27595-99bc-401f-802a-53526430fe01" link="https://ko-fi.com/ameliabun" />
-
+<a href="https://ko-fi.com/ameliabun">
+<img  href="https://ko-fi.com/ameliabun" width="245" height="49.5" alt="670f5a01c01ea9191809398c_support_me_on_kofi_blue" src="https://github.com/user-attachments/assets/a7a27595-99bc-401f-802a-53526430fe01" />
+</a>
 <img width="80%" alt="front_3D" src="https://github.com/user-attachments/assets/0ce40065-ffe4-4ef1-ae28-ccc8754a1a7a" />
 
 ### Notes:
