@@ -25,7 +25,7 @@ Frequency of 2.2MHz was chosen for the 3.3v rail to improve transient response a
 - [ ] Add a factory reset button seperate from BOOT.
 - [x] External antenna instead of built-in PCB
 - [x] Switch from ESP32-C2 to C6 or similiar for better matter compatbility and performance.
-- [ ] Use a dedicated ESP32 IC instead of a pre-made module as the PCB is already 4 layers hence the impedance matching is very easy and does not add additional cost. (1CAD-1.5CAD estimated savings at low quantities, not worth the trouble atm)
+- [ ] Use a dedicated ESP32 IC instead of a pre-made module as the PCB is already 4 layers hence the impedance matching is very easy and does not add additional cost. (1CAD-1.5CAD estimated savings at low quantities, not worth the trouble atm. It will also need 0201 components)
 - [x] Add a polymer/tantalum bulk cap for esp32 to reduce wifi transmission transients.
 - [ ] Consider pushign the boost capacitor in beteen inductor to reduce loop area, high current area will increase, but overall current area will reduce (I have no idea which one is better)
 - [ ] Calculate and confirm feed-forward capacitor for the 3.3v rail. (It is picked based on gut feeling)
