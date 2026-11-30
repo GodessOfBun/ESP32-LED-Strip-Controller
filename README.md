@@ -11,9 +11,9 @@ The board is designed for 25KHz in mind but can be used with a lower or higher f
 
 You can leave unused channnels empty and not solder them to reduce the cost. 
 
-The EFUSE is connfigured to be triggered at 5.51A. It features a 150ms-300ms~ soft-start to prevent sparks when connecting the power.
+Change the fuse according to your needs.
 
-Note: It features a 0201 test LED originally used as a fun challenge for soldering. I suggest changing it to a 0602/0402 package if using it in practice or debugging with it as it can be very challenging to solder.
+Note: It features a 0201 test LED originally used as a fun challenge for soldering, you can ignore it.
 
 A IPEX connector is used to debug and monitor the 3.3v rail ripple and transient performance. Note that IPEX connectors are not meant for frequent unplugging and replugging. The socket is rated for 30-50 mating cycles
 
@@ -25,8 +25,6 @@ A IPEX connector is used to debug and monitor the 3.3v rail ripple and transient
 
 ### Notes:
 Frequency of 2.2MHz was chosen for the 3.3v rail to improve transient response and performance/size of the buck converter. Efficiency is not a big concern for such an application.
-An eFuse (Hot-swap controller) was chosen for this board to prevent sparking upon plugging in and to reduce the required footprint for an ressetable poly fuse that can withstand 40-30v at 5A.
-
 
 ## Potential  Improvemtns:
 - [ ] Add a factory reset button seperate from BOOT
@@ -39,7 +37,7 @@ An eFuse (Hot-swap controller) was chosen for this board to prevent sparking upo
 - [ ] Improve hand-solderability, use bigger TVS diodes.
 - [ ] Add jumper for 3.3v from programming header.
 - [ ] (?) Debug LED for each channel
-- [ ] (?) RGB Indicator LED for when WiFI is connected and device is commisioned.
+- [X] (?) RGB Indicator LED for when WiFI is connected and device is commisioned. (not RGB but oh well, there's only so much space on this tiny board and I'm tired.)
 - [ ] (?) Software based SSFM solution for each channel to reduce EMI emitted from the LED Strips as they are difficult to shield and user assembled. For a simpler but less effective solution, Each channel can operate at a slightly different ferquency.
 - [ ] (?) eFuse skip jumper.
 
